@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Downloaded binaries & media outputs
+bin/
+downloads/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables
+.env
+.env.local
